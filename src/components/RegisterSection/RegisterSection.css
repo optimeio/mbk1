@@ -1,0 +1,144 @@
+/* src/components/RegisterSection/RegisterSection.css */
+
+.register-section {
+  width: 100%;
+  background-color: #f8f4f1;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  margin: 40px auto;
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.header-icon {
+  font-size: 2.5rem;
+  color: #ff6b00; /* Orange */
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #4a2c1a; /* Dark brown */
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: #8b7355; /* Medium brown */
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.cards-container {
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+}
+
+.register-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.register-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(255, 107, 0, 0.1); /* Light orange background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  color: #ff6b00; /* Orange */
+}
+
+.card-title {
+  font-size: 1.4rem;
+  color: #4a2c1a;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+.card-description {
+  color: #6b5c51;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0 0 25px 0;
+  flex-grow: 1; /* Pushes the button to the bottom if text length varies */
+}
+
+.cta-btn {
+  background: linear-gradient(135deg, #ff8c00, #ff6b00); /* Orange gradient */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.cta-btn:hover {
+  background: linear-gradient(135deg, #ffa033, #ff8c00);
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+}
+
+.external-icon {
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .cards-container {
+    flex-direction: column;
+  }
+  
+  .register-section {
+    padding: 30px 20px;
+    margin: 20px 15px;
+    width: auto;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

@@ -1,0 +1,100 @@
+/* ═══════════════════════════════════════════════
+   MBK Technology – Global Styles
+   ═══════════════════════════════════════════════ */
+
+/* ── Reset & Base ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Brand palette */
+  --clr-primary: #ff6b3d;
+  --clr-primary-light: #ff7f50;
+  --clr-accent: #e63946;
+  --clr-accent-pink: #ff3d6b;
+
+  /* Surface */
+  --clr-bg: #0a0a14;
+  --clr-bg-secondary: #111122;
+  --clr-surface: rgba(255, 255, 255, 0.04);
+  --clr-surface-hover: rgba(255, 255, 255, 0.08);
+
+  /* Text */
+  --clr-text: #f0f0f5;
+  --clr-text-muted: rgba(255, 255, 255, 0.6);
+  --clr-text-dim: rgba(255, 255, 255, 0.38);
+
+  /* Borders */
+  --clr-border: rgba(255, 255, 255, 0.08);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  /* Font */
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--clr-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 107, 61, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 107, 61, 0.5);
+}
+
+/* ── Selection ── */
+::selection {
+  background: rgba(255, 107, 61, 0.3);
+  color: #fff;
+}

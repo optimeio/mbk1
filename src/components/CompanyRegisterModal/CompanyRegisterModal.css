@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.company-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1200;
+  backdrop-filter: blur(4px);
+  font-family: 'Poppins', sans-serif;
+}
+
+.company-modal-container {
+  background-color: white;
+  width: 1000px;
+  max-width: 95%;
+  height: 600px;
+  max-height: 95vh;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* --- Left Panel --- */
+.company-left-panel {
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(180deg, #FF5A00 0%, #FF6B00 100%);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+.company-left-content {
+  max-width: 600px;
+}
+
+.company-hero-title {
+  font-size: 64px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+  margin: 0 0 30px 0;
+}
+
+.company-hero-desc {
+  font-size: 20px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 0 50px 0;
+}
+
+.company-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.company-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.benefit-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* --- Right Panel --- */
+.company-right-panel {
+  width: 50%;
+  height: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow-y: auto;
+}
+
+.company-close-btn {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #94A3B8;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.company-close-btn:hover {
+  color: #0F172A;
+}
+
+.company-form-container {
+  width: 100%;
+  max-width: 520px;
+  padding: 50px;
+  box-sizing: border-box;
+}
+
+/* Tabs */
+.company-top-tabs {
+  display: flex;
+  border-bottom: 1px solid #E2E8F0;
+  margin-bottom: 40px;
+}
+
+.company-tab {
+  background: none;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.company-tab.inactive {
+  color: #64748B;
+}
+
+.company-tab.inactive:hover {
+  color: #0F172A;
+}
+
+.company-tab.active {
+  color: #FF6B00;
+}
+
+.company-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #FF6B00;
+}
+
+/* Form Header */
+.company-form-header {
+  margin-bottom: 40px;
+}
+
+.company-form-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 10px 0;
+  line-height: 1.2;
+}
+
+.company-form-subtitle {
+  font-size: 16px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* Form */
+.company-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.c-form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.c-form-row.full-width input {
+  width: 100%;
+}
+
+.c-form-row.split input {
+  width: calc(50% - 10px);
+}
+
+.company-form input {
+  height: 56px;
+  padding-left: 18px;
+  padding-right: 18px;
+  border: 1px solid #D6DCE5;
+  border-radius: 14px;
+  background-color: #ffffff;
+  font-size: 15px;
+  color: #0F172A;
+  box-sizing: border-box;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.company-form input::placeholder {
+  color: #94A3B8;
+}
+
+.company-form input:focus {
+  border-color: #FF6B00;
+  box-shadow: 0 0 0 4px rgba(255, 107, 0, 0.1);
+}
+
+.c-password-wrapper {
+  position: relative;
+  width: calc(50% - 10px);
+  display: flex;
+  align-items: center;
+}
+
+.c-password-wrapper input {
+  width: 100%;
+  padding-right: 50px;
+}
+
+.c-eye-btn {
+  position: absolute;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #94A3B8;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.c-eye-btn:hover {
+  color: #0F172A;
+}
+
+.company-submit-btn {
+  width: 100%;
+  height: 56px;
+  background: linear-gradient(135deg, #FF8C00, #FF5A00);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(255, 107, 0, 0.3);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  font-family: inherit;
+}
+
+.company-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(255, 107, 0, 0.4);
+}
+
+.company-submit-btn:active {
+  transform: translateY(1px);
+}
+
+.company-signin-link {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 15px;
+  color: #64748B;
+}
+
+.company-signin-link a {
+  color: #007BFF;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.company-signin-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Behavior */
+@media (max-width: 1024px) {
+  .company-left-panel {
+    width: 40%;
+    padding: 40px;
+  }
+  .company-hero-title {
+    font-size: 48px;
+  }
+  .company-form-title {
+    font-size: 36px;
+  }
+  .company-right-panel {
+    width: 60%;
+  }
+}
+
+@media (max-width: 768px) {
+  .company-modal-container {
+    flex-direction: column;
+    height: 90vh;
+    overflow-y: auto;
+  }
+  .company-left-panel, .company-right-panel {
+    width: 100%;
+    height: auto;
+  }
+  .company-left-panel {
+    padding: 50px 30px;
+  }
+  .company-right-panel {
+    padding: 30px 15px;
+    overflow-y: visible;
+  }
+  .company-form-container {
+    padding: 20px;
+    max-width: 100%;
+  }
+  .c-form-row.split {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .c-form-row.split input,
+  .c-password-wrapper {
+    width: 100%;
+  }
+}
